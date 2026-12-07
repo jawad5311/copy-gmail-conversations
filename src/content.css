@@ -99,7 +99,7 @@
 
   position: fixed;
   right: max(24px, env(safe-area-inset-right));
-  bottom: max(40px, env(safe-area-inset-bottom));
+  bottom: max(80px, env(safe-area-inset-bottom));
   z-index: 2147483647;
   gap: 7px;
   min-height: 40px;
