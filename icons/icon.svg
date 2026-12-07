@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="16" y1="10" x2="112" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38A8FF"/>
+      <stop offset="52%" stop-color="#0A7AFF"/>
+      <stop offset="100%" stop-color="#004FCC"/>
+    </linearGradient>
+    <radialGradient id="top-sheen" cx="0.28" cy="0.16" r="0.72">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheet-grad" x1="74" y1="38" x2="74" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EDF4FF"/>
+    </linearGradient>
+    <filter id="card-shadow" x="34" y="30" width="80" height="90" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#001D57" flood-opacity="0.26"/>
+    </filter>
+    <clipPath id="squircle-clip">
+      <rect x="6" y="6" width="116" height="116" rx="26"/>
+    </clipPath>
+    <clipPath id="back-card-clip">
+      <rect x="26" y="25" width="54" height="66" rx="11"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base squircle layer -->
+  <g clip-path="url(#squircle-clip)">
+    <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#bg-grad)"/>
+    <rect x="6" y="6" width="116" height="116" rx="26" fill="url(#top-sheen)"/>
+    <rect x="7" y="7" width="114" height="114" rx="25" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2"/>
+  </g>
+
+  <!-- Back layer: translucent frosted mail/conversation card -->
+  <g clip-path="url(#back-card-clip)">
+    <rect x="26" y="25" width="54" height="66" rx="11" fill="#FFFFFF" fill-opacity="0.34"/>
+    <path d="M26 35 L53 53.5 L80 35" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="26.75" y="25.75" width="52.5" height="64.5" rx="10.25" stroke="#FFFFFF" stroke-opacity="0.52" stroke-width="1.5"/>
+
+  <!-- Front layer: copied transcript sheet -->
+  <g filter="url(#card-shadow)">
+    <rect x="46" y="38" width="56" height="66" rx="11" fill="url(#sheet-grad)"/>
+    <rect x="46.75" y="38.75" width="54.5" height="64.5" rx="10.25" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.5"/>
+  </g>
+
+  <!-- Abstract conversation lines (no text, clear hierarchy) -->
+  <rect x="56" y="52" width="24" height="6" rx="3" fill="#0066E0"/>
+  <rect x="56" y="66" width="36" height="5.5" rx="2.75" fill="#4C9EFF"/>
+  <rect x="56" y="79" width="29" height="5.5" rx="2.75" fill="#8DC2FF"/>
+</svg>

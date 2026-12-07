@@ -1,0 +1,10 @@
+{
+  "name": "copy-gmail-conversations",
+  "private": true,
+  "scripts": { "postinstall": "node scripts/prepare-ocr.cjs" },
+  "dependencies": {
+    "@tesseract.js-data/eng": "1.0.0",
+    "tesseract.js": "6.0.1",
+    "tesseract.js-core": "6.0.0"
+  }
+}
